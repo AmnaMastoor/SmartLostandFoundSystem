@@ -20,7 +20,7 @@ A web-based application designed to help users report lost items, submit found i
 - ASP.NET Core MVC
 - C#
 - SQL Server
-- Bootstrap (Frontend UI)
+- Html and Css (Frontend UI)
 - Entity Framework
 
 ---
